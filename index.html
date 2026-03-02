@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Travel Planner</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1> AI Travel Planner</h1>
+
+    <form action="/generate" method="POST">
+    <input type="number" name="budget" placeholder="Total Budget (₹)" required>
+    <input type="number" name="days" placeholder="Number of Days" required>
+    <input type="number" name="people" placeholder="Number of People" required>
+    <input type="text" name="destination" placeholder="Destination" required>
+
+    <select name="travel_type">
+        <option value="Budget">Budget</option>
+        <option value="Luxury">Luxury</option>
+        <option value="Adventure">Adventure</option>
+        <option value="Family">Family</option>
+    </select>
+
+    <button type="submit">Generate Plan</button>
+</form>
+    <pre id="result"></pre>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
